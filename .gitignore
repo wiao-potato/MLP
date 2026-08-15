@@ -1,0 +1,33 @@
+# 编译文件
+*.o
+*.obj
+
+# 动态/静态库
+*.so
+*.a
+*.dll
+*.dylib
+
+# 可执行文件
+main
+*.exe
+
+# 构建目录
+build/
+bin/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# 脚本文件
+*.sh
+
+# vscode文件
+.vscode
+
+# 输出文件
+model.csv
+output/
